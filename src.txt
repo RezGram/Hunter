@@ -1,9 +1,5 @@
 https://raw.githubusercontent.com/ishalumi/proxy-node-collector/refs/heads/main/output/easy_proxy_chatgpt.txt
 https://raw.githubusercontent.com/Choiyuk/ampn-sub/refs/heads/main/list.yml
-https://raw.githubusercontent.com/Tyoutakusen/zamie/refs/heads/main/LMGY
-https://raw.githubusercontent.com/Tyoutakusen/zamie/refs/heads/main/MBFX
-https://raw.githubusercontent.com/Tyoutakusen/zamie/refs/heads/main/XQJD
-https://raw.githubusercontent.com/Tyoutakusen/zamie/refs/heads/main/YDDY
-https://raw.githubusercontent.com/Tyoutakusen/zamie/refs/heads/main/ZCJD
-https://raw.githubusercontent.com/Tyoutakusen/zamie/refs/heads/main/ZMFX
-https://raw.githubusercontent.com/Tyoutakusen/zamie/refs/heads/main/ZYFXS
+https://raw.githubusercontent.com/sakha1370/OpenRay/refs/heads/main/output/site_access/aistudio_iran_verified.txt
+https://raw.githubusercontent.com/10Dream/VpnClashFaCollector/refs/heads/main/sub/tested/gemini_passed.txt
+https://raw.githubusercontent.com/A-K-6/v2ray_scrapper_repo/refs/heads/main/subscription.txt
